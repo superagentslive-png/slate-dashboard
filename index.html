@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>Slate Financial — Command Dashboard v2</title>
+<title>Operations Dashboard — demo</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
@@ -168,11 +168,12 @@ table.dt tr:hover td{background:var(--s3)}
 </style>
 </head>
 <body>
+<div style="background:#F0A91B;color:#10242B;font:600 13px/1.4 system-ui,sans-serif;padding:8px 14px;text-align:center;position:relative;z-index:9999">Demo with sample data. Names and figures are fictional. <a href="https://superagentslive-png.github.io/ai-portfolio/" style="color:#10242B">Back to portfolio</a></div>
 <div class="shell">
 
 <aside class="sidebar">
   <div class="logo">
-    <div class="logo-mark">SLATE</div>
+    <div class="logo-mark">DEMO</div>
     <div class="logo-tag">Operations v2</div>
   </div>
   <nav class="nav">
@@ -271,7 +272,7 @@ table.dt tr:hover td{background:var(--s3)}
       </thead>
       <tbody>
         <tr>
-          <td style="font-weight:500">Marlon</td>
+          <td style="font-weight:500">Marcus</td>
           <td class="mono" style="text-align:right;font-weight:700">66</td>
           <td class="mono" style="text-align:right;color:var(--amber)">10</td>
           <td class="mono" style="text-align:right;color:var(--blue);border-left:1px solid var(--b1)">12</td>
@@ -284,7 +285,7 @@ table.dt tr:hover td{background:var(--s3)}
           <td class="mono" style="text-align:right">3</td>
         </tr>
         <tr>
-          <td style="font-weight:500">Joe</td>
+          <td style="font-weight:500">Jon</td>
           <td class="mono" style="text-align:right;font-weight:700">30</td>
           <td class="mono" style="text-align:right;color:var(--amber)">5</td>
           <td class="mono" style="text-align:right;color:var(--blue);border-left:1px solid var(--b1)">9</td>
@@ -297,7 +298,7 @@ table.dt tr:hover td{background:var(--s3)}
           <td class="mono" style="text-align:right">2</td>
         </tr>
         <tr>
-          <td style="font-weight:500">Shawn</td>
+          <td style="font-weight:500">Sean</td>
           <td class="mono" style="text-align:right;font-weight:700">27</td>
           <td class="mono" style="text-align:right;color:var(--amber)">7</td>
           <td class="mono" style="text-align:right;color:var(--blue);border-left:1px solid var(--b1)">9</td>
@@ -310,7 +311,7 @@ table.dt tr:hover td{background:var(--s3)}
           <td class="mono" style="text-align:right">1</td>
         </tr>
         <tr>
-          <td style="font-weight:500">Roscoe</td>
+          <td style="font-weight:500">Ross</td>
           <td class="mono" style="text-align:right;font-weight:700">22</td>
           <td class="mono" style="text-align:right;color:var(--amber)">5</td>
           <td class="mono" style="text-align:right;color:var(--blue);border-left:1px solid var(--b1)">2</td>
@@ -323,7 +324,7 @@ table.dt tr:hover td{background:var(--s3)}
           <td class="mono" style="text-align:right">2</td>
         </tr>
         <tr>
-          <td style="font-weight:500">Maria Paula</td>
+          <td style="font-weight:500">Maria Elena</td>
           <td class="mono" style="text-align:right;font-weight:700">22</td>
           <td class="mono" style="text-align:right;color:var(--amber)">5</td>
           <td class="mono" style="text-align:right;color:var(--blue);border-left:1px solid var(--b1)">7</td>
@@ -336,7 +337,7 @@ table.dt tr:hover td{background:var(--s3)}
           <td class="mono" style="text-align:right">0</td>
         </tr>
         <tr>
-          <td style="font-weight:500">Fernando</td>
+          <td style="font-weight:500">Felipe</td>
           <td class="mono" style="text-align:right;font-weight:700">17</td>
           <td class="mono" style="text-align:right;color:var(--amber)">3</td>
           <td class="mono" style="text-align:right;color:var(--blue);border-left:1px solid var(--b1)">6</td>
@@ -349,7 +350,7 @@ table.dt tr:hover td{background:var(--s3)}
           <td class="mono" style="text-align:right">0</td>
         </tr>
         <tr>
-          <td style="font-weight:500">Juan Tamayo</td>
+          <td style="font-weight:500">Julian Torres</td>
           <td class="mono" style="text-align:right;font-weight:700">5</td>
           <td class="mono" style="text-align:right;color:var(--t3)">0</td>
           <td class="mono" style="text-align:right;color:var(--blue);border-left:1px solid var(--b1)">0</td>
@@ -362,7 +363,7 @@ table.dt tr:hover td{background:var(--s3)}
           <td class="mono" style="text-align:right">0</td>
         </tr>
         <tr>
-          <td style="font-weight:500">Jacob</td>
+          <td style="font-weight:500">Jason</td>
           <td class="mono" style="text-align:right;font-weight:700">5</td>
           <td class="mono" style="text-align:right;color:var(--t3)">0</td>
           <td class="mono" style="text-align:right;color:var(--blue);border-left:1px solid var(--b1)">0</td>
@@ -421,13 +422,13 @@ table.dt tr:hover td{background:var(--s3)}
           <th style="width:65px;text-align:right">Moves LW</th>
         </tr></thead>
         <tbody id="mom-rep-tbody">
-          <tr><td style="font-weight:500">Marlon</td><td class="mono" style="text-align:right">4</td><td class="mono" style="text-align:right;color:var(--t3)">19</td><td><span class="mom-delta dn" style="font-size:10px">▼ 79%</span></td><td class="mono" style="text-align:right">10</td><td class="mono" style="text-align:right;color:var(--t3)">52</td></tr>
-          <tr><td style="font-weight:500">Shawn</td><td class="mono" style="text-align:right">7</td><td class="mono" style="text-align:right;color:var(--t3)">13</td><td><span class="mom-delta dn" style="font-size:10px">▼ 46%</span></td><td class="mono" style="text-align:right">7</td><td class="mono" style="text-align:right;color:var(--t3)">33</td></tr>
-          <tr><td style="font-weight:500">Roscoe</td><td class="mono" style="text-align:right">7</td><td class="mono" style="text-align:right;color:var(--t3)">6</td><td><span class="mom-delta up" style="font-size:10px">▲ 17%</span></td><td class="mono" style="text-align:right">5</td><td class="mono" style="text-align:right;color:var(--t3)">17</td></tr>
-          <tr><td style="font-weight:500">Maria Paula</td><td class="mono" style="text-align:right">4</td><td class="mono" style="text-align:right;color:var(--t3)">6</td><td><span class="mom-delta dn" style="font-size:10px">▼ 33%</span></td><td class="mono" style="text-align:right">5</td><td class="mono" style="text-align:right;color:var(--t3)">14</td></tr>
-          <tr><td style="font-weight:500">Joe</td><td class="mono" style="text-align:right">3</td><td class="mono" style="text-align:right;color:var(--t3)">9</td><td><span class="mom-delta dn" style="font-size:10px">▼ 67%</span></td><td class="mono" style="text-align:right">5</td><td class="mono" style="text-align:right;color:var(--t3)">19</td></tr>
-          <tr><td style="font-weight:500">Fernando</td><td class="mono" style="text-align:right">2</td><td class="mono" style="text-align:right;color:var(--t3)">1</td><td><span class="mom-delta up" style="font-size:10px">▲ 100%</span></td><td class="mono" style="text-align:right">3</td><td class="mono" style="text-align:right;color:var(--t3)">18</td></tr>
-          <tr><td style="font-weight:500">Jacob</td><td class="mono" style="text-align:right">1</td><td class="mono" style="text-align:right;color:var(--t3)">2</td><td><span class="mom-delta dn" style="font-size:10px">▼ 50%</span></td><td class="mono" style="text-align:right">0</td><td class="mono" style="text-align:right;color:var(--t3)">3</td></tr>
+          <tr><td style="font-weight:500">Marcus</td><td class="mono" style="text-align:right">4</td><td class="mono" style="text-align:right;color:var(--t3)">19</td><td><span class="mom-delta dn" style="font-size:10px">▼ 79%</span></td><td class="mono" style="text-align:right">10</td><td class="mono" style="text-align:right;color:var(--t3)">52</td></tr>
+          <tr><td style="font-weight:500">Sean</td><td class="mono" style="text-align:right">7</td><td class="mono" style="text-align:right;color:var(--t3)">13</td><td><span class="mom-delta dn" style="font-size:10px">▼ 46%</span></td><td class="mono" style="text-align:right">7</td><td class="mono" style="text-align:right;color:var(--t3)">33</td></tr>
+          <tr><td style="font-weight:500">Ross</td><td class="mono" style="text-align:right">7</td><td class="mono" style="text-align:right;color:var(--t3)">6</td><td><span class="mom-delta up" style="font-size:10px">▲ 17%</span></td><td class="mono" style="text-align:right">5</td><td class="mono" style="text-align:right;color:var(--t3)">17</td></tr>
+          <tr><td style="font-weight:500">Maria Elena</td><td class="mono" style="text-align:right">4</td><td class="mono" style="text-align:right;color:var(--t3)">6</td><td><span class="mom-delta dn" style="font-size:10px">▼ 33%</span></td><td class="mono" style="text-align:right">5</td><td class="mono" style="text-align:right;color:var(--t3)">14</td></tr>
+          <tr><td style="font-weight:500">Jon</td><td class="mono" style="text-align:right">3</td><td class="mono" style="text-align:right;color:var(--t3)">9</td><td><span class="mom-delta dn" style="font-size:10px">▼ 67%</span></td><td class="mono" style="text-align:right">5</td><td class="mono" style="text-align:right;color:var(--t3)">19</td></tr>
+          <tr><td style="font-weight:500">Felipe</td><td class="mono" style="text-align:right">2</td><td class="mono" style="text-align:right;color:var(--t3)">1</td><td><span class="mom-delta up" style="font-size:10px">▲ 100%</span></td><td class="mono" style="text-align:right">3</td><td class="mono" style="text-align:right;color:var(--t3)">18</td></tr>
+          <tr><td style="font-weight:500">Jason</td><td class="mono" style="text-align:right">1</td><td class="mono" style="text-align:right;color:var(--t3)">2</td><td><span class="mom-delta dn" style="font-size:10px">▼ 50%</span></td><td class="mono" style="text-align:right">0</td><td class="mono" style="text-align:right;color:var(--t3)">3</td></tr>
         </tbody>
       </table>
     </div>
@@ -535,7 +536,7 @@ table.dt tr:hover td{background:var(--s3)}
       </tr></thead>
       <tbody>
         <tr><td style="font-weight:500">Awaiting Stipulation</td><td class="mono">53</td><td class="mono" style="color:var(--amber)">$210,241</td><td class="mono">$3,966</td><td class="mono">~14d</td><td><span class="risk-pill risk-HIGH">HIGH</span></td><td style="font-size:11px;color:var(--t3)">Response dates overdue on 18 cases</td></tr>
-        <tr><td style="font-weight:500">Negotiation</td><td class="mono">50</td><td class="mono" style="color:var(--blue)">$379,573</td><td class="mono">$7,591</td><td class="mono">~9d</td><td><span class="risk-pill risk-MED">MED</span></td><td style="font-size:11px;color:var(--t3)">High-value stage — John Heffernan $30.7K</td></tr>
+        <tr><td style="font-weight:500">Negotiation</td><td class="mono">50</td><td class="mono" style="color:var(--blue)">$379,573</td><td class="mono">$7,591</td><td class="mono">~9d</td><td><span class="risk-pill risk-MED">MED</span></td><td style="font-size:11px;color:var(--t3)">High-value stage — Dana Strand $30.7K</td></tr>
         <tr><td style="font-weight:500">Stip Sent to Client</td><td class="mono">19</td><td class="mono" style="color:var(--teal)">$104,000</td><td class="mono">$5,474</td><td class="mono">~6d</td><td><span class="risk-pill risk-MED">MED</span></td><td style="font-size:11px;color:var(--t3)">Awaiting client signature — follow up now</td></tr>
         <tr><td style="font-weight:500">POA / File Prep stages</td><td class="mono">57</td><td class="mono" style="color:var(--t2)">$153,000</td><td class="mono">$2,684</td><td class="mono">—</td><td><span class="risk-pill risk-LOW">LOW</span></td><td style="font-size:11px;color:var(--t3)">Early pipeline, lower urgency</td></tr>
       </tbody>
@@ -620,7 +621,7 @@ table.dt tr:hover td{background:var(--s3)}
             <span class="ai-chip" onclick="quick('Which reps are underperforming right now and what specifically should their manager do?')">Rep coaching ↗</span>
             <span class="ai-chip" onclick="quick('What are the top 5 actions today to maximize wins this week?')">Today\'s moves ↗</span>
             <span class="ai-chip" onclick="quick('53 cases in Awaiting Stip worth $210K. How do we move the most to Won this week?')">Close the stips ↗</span>
-            <span class="ai-chip" onclick="quick('Fernando Gallego 21% close rate. Root cause analysis and manager playbook.')">Fernando audit ↗</span>
+            <span class="ai-chip" onclick="quick('Felipe Garza 21% close rate. Root cause analysis and manager playbook.')">Felipe audit ↗</span>
             <span class="ai-chip" onclick="quick('The CRM shows 53 Awaiting Stip but our tracking sheet showed 73. 19 Stip Sent vs 50. Operationally what does this mean and what is the fix?')">Data trust fix ↗</span>
           </div>
         </div>
@@ -645,25 +646,25 @@ table.dt tr:hover td{background:var(--s3)}
 const DAILY=[{date:"2025-12-24",Lost:0,Won:1},{date:"2025-12-29",Lost:0,Won:11},{date:"2025-12-30",Lost:0,Won:11},{date:"2026-01-05",Lost:0,Won:17},{date:"2026-01-06",Lost:2,Won:16},{date:"2026-01-12",Lost:3,Won:17},{date:"2026-01-13",Lost:5,Won:12},{date:"2026-01-14",Lost:1,Won:8},{date:"2026-01-15",Lost:3,Won:8},{date:"2026-01-19",Lost:0,Won:19},{date:"2026-01-20",Lost:12,Won:113},{date:"2026-01-21",Lost:116,Won:283},{date:"2026-01-22",Lost:2,Won:13},{date:"2026-01-26",Lost:0,Won:14},{date:"2026-01-27",Lost:20,Won:16},{date:"2026-01-28",Lost:25,Won:14},{date:"2026-01-29",Lost:5,Won:14},{date:"2026-02-02",Lost:4,Won:20},{date:"2026-02-04",Lost:15,Won:17},{date:"2026-02-05",Lost:2,Won:17},{date:"2026-02-06",Lost:0,Won:11},{date:"2026-02-09",Lost:0,Won:13},{date:"2026-02-10",Lost:3,Won:9},{date:"2026-02-11",Lost:0,Won:6},{date:"2026-02-12",Lost:5,Won:5},{date:"2026-02-16",Lost:4,Won:20},{date:"2026-02-17",Lost:1,Won:16},{date:"2026-02-18",Lost:0,Won:4},{date:"2026-02-19",Lost:0,Won:13},{date:"2026-02-20",Lost:2,Won:12},{date:"2026-02-23",Lost:3,Won:10},{date:"2026-02-24",Lost:0,Won:9},{date:"2026-02-25",Lost:1,Won:6},{date:"2026-02-26",Lost:0,Won:21},{date:"2026-02-27",Lost:7,Won:16},{date:"2026-03-02",Lost:4,Won:6},{date:"2026-03-03",Lost:1,Won:8},{date:"2026-03-04",Lost:9,Won:19},{date:"2026-03-05",Lost:6,Won:20},{date:"2026-03-06",Lost:1,Won:15},{date:"2026-03-09",Lost:5,Won:6},{date:"2026-03-10",Lost:2,Won:10},{date:"2026-03-11",Lost:0,Won:15},{date:"2026-03-12",Lost:5,Won:6},{date:"2026-03-13",Lost:1,Won:5},{date:"2026-03-16",Lost:1,Won:22},{date:"2026-03-17",Lost:3,Won:15},{date:"2026-03-18",Lost:0,Won:8},{date:"2026-03-19",Lost:1,Won:10},{date:"2026-03-20",Lost:6,Won:12},{date:"2026-03-23",Lost:5,Won:12},{date:"2026-03-24",Lost:1,Won:9},{date:"2026-03-25",Lost:0,Won:17},{date:"2026-03-26",Lost:3,Won:7},{date:"2026-03-27",Lost:1,Won:18},{date:"2026-03-30",Lost:4,Won:22},{date:"2026-03-31",Lost:2,Won:8}];
 
 const REPS=[
-  {name:"Marlon Altamirano",total:606,won:188,lost:3,active:39,cr:31.0,lr:0.5,color:"#22c55e",
+  {name:"Marcus Alder",total:606,won:188,lost:3,active:39,cr:31.0,lr:0.5,color:"#22c55e",
    monthly:{Dec:3,Jan:80,Feb:62,Mar:43}},
-  {name:"Shawn Prioleau",total:388,won:160,lost:3,active:22,cr:41.2,lr:0.8,color:"#3b82f6",
+  {name:"Sean Porter",total:388,won:160,lost:3,active:22,cr:41.2,lr:0.8,color:"#3b82f6",
    monthly:{Dec:7,Jan:62,Feb:45,Mar:46}},
-  {name:"Joe Esquivel",total:375,won:127,lost:8,active:20,cr:33.9,lr:2.1,color:"#a855f7",
+  {name:"Jon Ellison",total:375,won:127,lost:8,active:20,cr:33.9,lr:2.1,color:"#a855f7",
    monthly:{Dec:1,Jan:73,Feb:26,Mar:27}},
-  {name:"Roscoe Perkett",total:311,won:113,lost:8,active:6,cr:36.3,lr:2.6,color:"#f97316",
+  {name:"Ross Paxton",total:311,won:113,lost:8,active:6,cr:36.3,lr:2.6,color:"#f97316",
    monthly:{Dec:4,Jan:55,Feb:27,Mar:27}},
-  {name:"Maria Paula Marin",total:218,won:57,lost:1,active:20,cr:26.1,lr:0.5,color:"#ec4899",
+  {name:"Maria Elena Moreno",total:218,won:57,lost:1,active:20,cr:26.1,lr:0.5,color:"#ec4899",
    monthly:{Dec:1,Jan:18,Feb:21,Mar:17}},
-  {name:"Fernando Gallego",total:179,won:38,lost:2,active:14,cr:21.2,lr:1.1,color:"#f59e0b",
+  {name:"Felipe Garza",total:179,won:38,lost:2,active:14,cr:21.2,lr:1.1,color:"#f59e0b",
    monthly:{Dec:0,Jan:10,Feb:15,Mar:13}},
-  {name:"Jacob Trowbridge",total:59,won:25,lost:1,active:2,cr:42.4,lr:1.7,color:"#14b8a6",
+  {name:"Jason Turner",total:59,won:25,lost:1,active:2,cr:42.4,lr:1.7,color:"#14b8a6",
    monthly:{Dec:0,Jan:9,Feb:7,Mar:9}},
-  {name:"Juan Tamayo",total:80,won:20,lost:0,active:0,cr:25.0,lr:0.0,color:"#84cc16",
+  {name:"Julian Torres",total:80,won:20,lost:0,active:0,cr:25.0,lr:0.0,color:"#84cc16",
    monthly:{Dec:2,Jan:14,Feb:3,Mar:1}},
 ];
 
-const ACTIVE=[{client:"Christina Mack",negotiator:"Marlon Altamirano",case_manager:"Jacob Trowbridge",creditor:"CREDITONEBNK",debt:"$872.35",response_date:"",urgent:"no",status:"Awaiting Stipulation"},{client:"Mckenzie Murphy",negotiator:"Marlon Altamirano",case_manager:"Jacob Trowbridge",creditor:"CBNA",debt:"$5898.27",response_date:"6/02/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Eric Berg",negotiator:"Marlon Altamirano",case_manager:"Roscoe Perkett",creditor:"CELTIC/CONT",debt:"$1463.16",response_date:"3/14/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Lynn Rush",negotiator:"Marlon Altamirano",case_manager:"Roscoe Perkett",creditor:"CRDTONEBNK",debt:"$981.66",response_date:"5/05/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Thomas Ensworth",negotiator:"Marlon Altamirano",case_manager:"Roscoe Perkett",creditor:"WEBBANKAVANT",debt:"$1885.96",response_date:"4/21/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Don Collett",negotiator:"Shawn Prioleau",case_manager:"Shawn Prioleau",creditor:"CAPITAL ONE",debt:"$3002.35",response_date:"4/11/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Antonio Serna",negotiator:"Marlon Altamirano",case_manager:"Jacob Trowbridge",creditor:"CCB/PETLND",debt:"$5595.69",response_date:"",urgent:"no",status:"Awaiting Stipulation"},{client:"Antonio Castillo",negotiator:"Fernando Gallego",case_manager:"Fernando Gallego",creditor:"CAPITAL ONE",debt:"$3963.21",response_date:"4/21/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Alexis Vasquez",negotiator:"Marlon Altamirano",case_manager:"Maria Paula Marin",creditor:"SYNCB/EBAY",debt:"$3397.26",response_date:"",urgent:"no",status:"Awaiting Stipulation"},{client:"Lonzel Chambliss",negotiator:"Marlon Altamirano",case_manager:"Jacob Trowbridge",creditor:"SYNCB/PPC",debt:"$4434.77",response_date:"4/10/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Martin Cardona Navarrete",negotiator:"Marlon Altamirano",case_manager:"Joe Esquivel",creditor:"CBNA",debt:"$11238.33",response_date:"4/21/25",urgent:"no",status:"Awaiting Stipulation"},{client:"Lori Johnson",negotiator:"Roscoe Perkett",case_manager:"Roscoe Perkett",creditor:"SYNCB/CARECR",debt:"$4940.20",response_date:"5/11/26",urgent:"no",status:"Awaiting Stipulation"},{client:"David Foster",negotiator:"Marlon Altamirano",case_manager:"Jacob Trowbridge",creditor:"SYNCB/PPC",debt:"$670.23",response_date:"",urgent:"no",status:"Awaiting Stipulation"},{client:"Cindy Christ",negotiator:"Shawn Prioleau",case_manager:"Shawn Prioleau",creditor:"CAPITAL ONE",debt:"$3399.36",response_date:"4/05/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Sue Alvarado",negotiator:"Shawn Prioleau",case_manager:"Roscoe Perkett",creditor:"CAPITAL ONE",debt:"$9588.25",response_date:"4/01/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Joanne Mayberry",negotiator:"Marlon Altamirano",case_manager:"Jacob Trowbridge",creditor:"COMENITYCAPITALBANK/OVER",debt:"$1003.02",response_date:"5/08/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Tara Stauffenberg",negotiator:"Shawn Prioleau",case_manager:"Shawn Prioleau",creditor:"CREDITONEBNK",debt:"$1561.47",response_date:"4/15/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Carmen Burgos",negotiator:"Joe Esquivel",case_manager:"Joe Esquivel",creditor:"BRCLYOLDNAVY",debt:"$2462.80",response_date:"3/29/25",urgent:"no",status:"Awaiting Stipulation"},{client:"Yliana Rodriguez",negotiator:"Marlon Altamirano",case_manager:"Joe Esquivel",creditor:"CCB/BURLIN",debt:"$1562.24",response_date:"3/23/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Cecil Littlejohn",negotiator:"Shawn Prioleau",case_manager:"Shawn Prioleau",creditor:"ZEAL CU",debt:"$4645.83",response_date:"3/31/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Denid Marquez",negotiator:"Roscoe Perkett",case_manager:"Roscoe Perkett",creditor:"LENDMARK",debt:"$8271.99",response_date:"3/12/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Stacey Pollan",negotiator:"Marlon Altamirano",case_manager:"Jacob Trowbridge",creditor:"ELAN FIN SVC",debt:"$11377.26",response_date:"",urgent:"no",status:"Awaiting Stipulation"},{client:"Asha L Pearson",negotiator:"Shawn Prioleau",case_manager:"Shawn Prioleau",creditor:"LENDMARK",debt:"$6260.21",response_date:"4/03/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Isis Cedeno",negotiator:"Maria Paula Marin",case_manager:"Joe Esquivel",creditor:"CREDITONEBNK",debt:"$2002.14",response_date:"3/27/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Christopher Howell",negotiator:"Fernando Gallego",case_manager:"Joe Esquivel",creditor:"ONEMAIN",debt:"$10005.78",response_date:"3/25/26",urgent:"no",status:"Awaiting Stipulation"},{client:"George Vassar",negotiator:"Joe Esquivel",case_manager:"Joe Esquivel",creditor:"CITI",debt:"$3521.75",response_date:"2/17/26",urgent:"no",status:"Awaiting Stipulation"},{client:"George Vassar",negotiator:"Joe Esquivel",case_manager:"Joe Esquivel",creditor:"CAPITAL ONE",debt:"$16571.06",response_date:"2/17/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Towanda Anderson",negotiator:"Shawn Prioleau",case_manager:"Shawn Prioleau",creditor:"CAPITAL ONE",debt:"$4263.25",response_date:"3/19/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Martin Hernandez",negotiator:"Joe Esquivel",case_manager:"Joe Esquivel",creditor:"THD/CBNA",debt:"$3080.57",response_date:"2/27/25",urgent:"no",status:"Awaiting Stipulation"},{client:"Heather Garza",negotiator:"Maria Paula Marin",case_manager:"Joe Esquivel",creditor:"WF/HOTELS",debt:"$6185.17",response_date:"2/12/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Elisha Haywood",negotiator:"Maria Paula Marin",case_manager:"Maria Paula Marin",creditor:"LVNVFUNDG",debt:"$1188.95",response_date:"",urgent:"no",status:"Stip sent to client"},{client:"Danuris Gonzalez Reyes",negotiator:"Marlon Altamirano",case_manager:"Maria Paula Marin",creditor:"JPMCB CARD",debt:"$5739.16",response_date:"",urgent:"no",status:"Stip sent to client"},{client:"Amanda Ruckey",negotiator:"Marlon Altamirano",case_manager:"Roscoe Perkett",creditor:"SYNCB/PPC",debt:"$5169.59",response_date:"4/13/26",urgent:"no",status:"Stip sent to client"},{client:"Lilian Garcia",negotiator:"Maria Paula Marin",case_manager:"Maria Paula Marin",creditor:"CAP ONE",debt:"$5758.95",response_date:"",urgent:"no",status:"Stip sent to client"},{client:"Makayla Mesec",negotiator:"Shawn Prioleau",case_manager:"Shawn Prioleau",creditor:"CAPITAL ONE",debt:"$7538.71",response_date:"4/22/26",urgent:"no",status:"Stip sent to client"},{client:"Anthony Bacich",negotiator:"Jacob Trowbridge",case_manager:"Jacob Trowbridge",creditor:"DISCOVERBANK",debt:"$10267.10",response_date:"",urgent:"no",status:"Stip sent to client"},{client:"Kiara Brooks",negotiator:"Marlon Altamirano",case_manager:"Shawn Prioleau",creditor:"CB/VICSCRT",debt:"$1159.70",response_date:"3/30/26",urgent:"no",status:"Stip sent to client"},{client:"Karla Martinez",negotiator:"Joe Esquivel",case_manager:"Joe Esquivel",creditor:"CB/EXPRESS",debt:"$2391.66",response_date:"5/01/26",urgent:"no",status:"Stip sent to client"},{client:"Somkhit Vilaysak",negotiator:"Marlon Altamirano",case_manager:"Jacob Trowbridge",creditor:"CAPITAL ONE",debt:"$11187.18",response_date:"",urgent:"no",status:"Stip sent to client"},{client:"Pedro Caprille",negotiator:"Maria Paula Marin",case_manager:"Maria Paula Marin",creditor:"DISCOVERBANK",debt:"$10644.48",response_date:"1/26/26",urgent:"no",status:"Stip sent to client"},{client:"Jamie Davis",negotiator:"Shawn Prioleau",case_manager:"Shawn Prioleau",creditor:"CREDITONEBNK",debt:"$2860.77",response_date:"",urgent:"no",status:"Negotiation"},{client:"Kaitlyn Armstrong",negotiator:"Roscoe Perkett",case_manager:"Roscoe Perkett",creditor:"SYNCB/CARECR",debt:"$2400.95",response_date:"4/29/26",urgent:"no",status:"Negotiation"},{client:"Jean Hendricks",negotiator:"Shawn Prioleau",case_manager:"Shawn Prioleau",creditor:"DISCOVERBANK",debt:"$4943.66",response_date:"4/23/26",urgent:"no",status:"Negotiation"},{client:"Daniel Chaisson",negotiator:"Roscoe Perkett",case_manager:"Roscoe Perkett",creditor:"BK OF AMER",debt:"$4444.30",response_date:"6/02/26",urgent:"no",status:"Negotiation"},{client:"Jenn Faircloth",negotiator:"Marlon Altamirano",case_manager:"Jacob Trowbridge",creditor:"ONEMAIN",debt:"$10132.78",response_date:"",urgent:"no",status:"Negotiation"},{client:"Deborah Reilly",negotiator:"Maria Paula Marin",case_manager:"Jacob Trowbridge",creditor:"UPGRADE INC",debt:"$15392.42",response_date:"5/04/26",urgent:"no",status:"Negotiation"},{client:"Hailly Green",negotiator:"Marlon Altamirano",case_manager:"Maria Paula Marin",creditor:"WFBNA CARD",debt:"$16745.05",response_date:"",urgent:"no",status:"Negotiation"},{client:"Judith Fortulien",negotiator:"Fernando Gallego",case_manager:"Shawn Prioleau",creditor:"CREDITONEBNK",debt:"$1192.09",response_date:"7/08/26",urgent:"no",status:"Negotiation"},{client:"Irma Mata de Lujan",negotiator:"Joe Esquivel",case_manager:"Joe Esquivel",creditor:"CBNA",debt:"$3722.88",response_date:"4/01/26",urgent:"no",status:"Negotiation"},{client:"Rick Dowe",negotiator:"Joe Esquivel",case_manager:"Joe Esquivel",creditor:"Discover",debt:"$7638.60",response_date:"4/02/26",urgent:"no",status:"Negotiation"},{client:"Juan Alvarez",negotiator:"Joe Esquivel",case_manager:"Joe Esquivel",creditor:"AVANT",debt:"$11152.86",response_date:"4/11/26",urgent:"no",status:"Negotiation"},{client:"Chaiphet Ratsadavong",negotiator:"Marlon Altamirano",case_manager:"Jacob Trowbridge",creditor:"DISCOVERBANK",debt:"$11209.01",response_date:"5/08/26",urgent:"no",status:"Negotiation"},{client:"Jose Zamora",negotiator:"Fernando Gallego",case_manager:"Joe Esquivel",creditor:"CAP ONE",debt:"$10489.35",response_date:"3/21/26",urgent:"no",status:"Negotiation"},{client:"John Heffernan",negotiator:"Roscoe Perkett",case_manager:"Roscoe Perkett",creditor:"JPMCB CARD",debt:"$30770.53",response_date:"8/10/26",urgent:"no",status:"Negotiation"},{client:"Julia Sanchez",negotiator:"Marlon Altamirano",case_manager:"Joe Esquivel",creditor:"CAPITAL ONE",debt:"$5984.31",response_date:"4/06/26",urgent:"no",status:"Negotiation"},{client:"Eduardo Sanchez",negotiator:"Joe Esquivel",case_manager:"Joe Esquivel",creditor:"Citibank",debt:"$22664.00",response_date:"6/22/24",urgent:"no",status:"Negotiation"},{client:"Ilija Iliev",negotiator:"Marlon Altamirano",case_manager:"Shawn Prioleau",creditor:"BK OF AMER",debt:"$34470.43",response_date:"1/07/27",urgent:"no",status:"Negotiation"},{client:"Stephen Suhre",negotiator:"Shawn Prioleau",case_manager:"Shawn Prioleau",creditor:"WFBNA CARD",debt:"$8033.17",response_date:"3/31/26",urgent:"no",status:"Negotiation"},{client:"Ryan Duffy",negotiator:"Shawn Prioleau",case_manager:"Shawn Prioleau",creditor:"CREDITONEBNK",debt:"$1484.86",response_date:"3/28/26",urgent:"no",status:"Negotiation"}];
+const ACTIVE=[{client:"Sawyer Petrakis",negotiator:"Marcus Alder",case_manager:"Jason Turner",creditor:"CREDITONEBNK",debt:"$1032.19",response_date:"",urgent:"no",status:"Awaiting Stipulation"},{client:"Finley Kowalski",negotiator:"Marcus Alder",case_manager:"Jason Turner",creditor:"CBNA",debt:"$5360.04",response_date:"6/02/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Kendall Mbeki",negotiator:"Marcus Alder",case_manager:"Ross Paxton",creditor:"CELTIC/CONT",debt:"$1393.87",response_date:"3/14/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Reese Rasmussen",negotiator:"Marcus Alder",case_manager:"Ross Paxton",creditor:"CRDTONEBNK",debt:"$1185.01",response_date:"5/05/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Devon Thackeray",negotiator:"Marcus Alder",case_manager:"Ross Paxton",creditor:"WEBBANKAVANT",debt:"$1947.68",response_date:"4/21/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Reese Whitlock",negotiator:"Sean Porter",case_manager:"Sean Porter",creditor:"CAPITAL ONE",debt:"$2728.26",response_date:"4/11/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Noel Hargrove",negotiator:"Marcus Alder",case_manager:"Jason Turner",creditor:"CCB/PETLND",debt:"$5080.61",response_date:"",urgent:"no",status:"Awaiting Stipulation"},{client:"Emerson Kowalski",negotiator:"Felipe Garza",case_manager:"Felipe Garza",creditor:"CAPITAL ONE",debt:"$4233.57",response_date:"4/21/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Finley Nakamura",negotiator:"Marcus Alder",case_manager:"Maria Elena Moreno",creditor:"SYNCB/EBAY",debt:"$4051.44",response_date:"",urgent:"no",status:"Awaiting Stipulation"},{client:"Dana Mbeki",negotiator:"Marcus Alder",case_manager:"Jason Turner",creditor:"SYNCB/PPC",debt:"$4200.17",response_date:"4/10/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Devon Farrow",negotiator:"Marcus Alder",case_manager:"Jon Ellison",creditor:"CBNA",debt:"$13176.07",response_date:"4/21/25",urgent:"no",status:"Awaiting Stipulation"},{client:"Dana Rasmussen",negotiator:"Ross Paxton",case_manager:"Ross Paxton",creditor:"SYNCB/CARECR",debt:"$3717.29",response_date:"5/11/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Alex Strand",negotiator:"Marcus Alder",case_manager:"Jason Turner",creditor:"SYNCB/PPC",debt:"$732.58",response_date:"",urgent:"no",status:"Awaiting Stipulation"},{client:"Blair Sandoval",negotiator:"Sean Porter",case_manager:"Sean Porter",creditor:"CAPITAL ONE",debt:"$4429.54",response_date:"4/05/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Quinn Abernathy",negotiator:"Sean Porter",case_manager:"Ross Paxton",creditor:"CAPITAL ONE",debt:"$10126.15",response_date:"4/01/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Blair Collier",negotiator:"Marcus Alder",case_manager:"Jason Turner",creditor:"COMENITYCAPITALBANK/OVER",debt:"$1266.00",response_date:"5/08/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Alex Iverson",negotiator:"Sean Porter",case_manager:"Sean Porter",creditor:"CREDITONEBNK",debt:"$1570.06",response_date:"4/15/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Casey Zamora",negotiator:"Jon Ellison",case_manager:"Jon Ellison",creditor:"BRCLYOLDNAVY",debt:"$2426.25",response_date:"3/29/25",urgent:"no",status:"Awaiting Stipulation"},{client:"Quinn Whitlock",negotiator:"Marcus Alder",case_manager:"Jon Ellison",creditor:"CCB/BURLIN",debt:"$1731.29",response_date:"3/23/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Ellis Hargrove",negotiator:"Sean Porter",case_manager:"Sean Porter",creditor:"ZEAL CU",debt:"$5775.40",response_date:"3/31/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Peyton Petrakis",negotiator:"Ross Paxton",case_manager:"Ross Paxton",creditor:"LENDMARK",debt:"$8374.96",response_date:"3/12/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Cameron Voss",negotiator:"Marcus Alder",case_manager:"Jason Turner",creditor:"ELAN FIN SVC",debt:"$14779.74",response_date:"",urgent:"no",status:"Awaiting Stipulation"},{client:"Parker Barrow",negotiator:"Sean Porter",case_manager:"Sean Porter",creditor:"LENDMARK",debt:"$6984.53",response_date:"4/03/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Jordan Sandoval",negotiator:"Maria Elena Moreno",case_manager:"Jon Ellison",creditor:"CREDITONEBNK",debt:"$1473.92",response_date:"3/27/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Parker Petrakis",negotiator:"Felipe Garza",case_manager:"Jon Ellison",creditor:"ONEMAIN",debt:"$13397.15",response_date:"3/25/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Casey Rasmussen",negotiator:"Jon Ellison",case_manager:"Jon Ellison",creditor:"CITI",debt:"$2783.71",response_date:"2/17/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Casey Rasmussen",negotiator:"Jon Ellison",case_manager:"Jon Ellison",creditor:"CAPITAL ONE",debt:"$20128.38",response_date:"2/17/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Riley Brennan",negotiator:"Sean Porter",case_manager:"Sean Porter",creditor:"CAPITAL ONE",debt:"$4809.11",response_date:"3/19/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Morgan Hargrove",negotiator:"Jon Ellison",case_manager:"Jon Ellison",creditor:"THD/CBNA",debt:"$3018.58",response_date:"2/27/25",urgent:"no",status:"Awaiting Stipulation"},{client:"Noel Voss",negotiator:"Maria Elena Moreno",case_manager:"Jon Ellison",creditor:"WF/HOTELS",debt:"$4537.33",response_date:"2/12/26",urgent:"no",status:"Awaiting Stipulation"},{client:"Skyler Farrow",negotiator:"Maria Elena Moreno",case_manager:"Maria Elena Moreno",creditor:"LVNVFUNDG",debt:"$1378.22",response_date:"",urgent:"no",status:"Stip sent to client"},{client:"Shea Mbeki",negotiator:"Marcus Alder",case_manager:"Maria Elena Moreno",creditor:"JPMCB CARD",debt:"$6395.48",response_date:"",urgent:"no",status:"Stip sent to client"},{client:"Parker Whitlock",negotiator:"Marcus Alder",case_manager:"Ross Paxton",creditor:"SYNCB/PPC",debt:"$5898.29",response_date:"4/13/26",urgent:"no",status:"Stip sent to client"},{client:"Finley Abernathy",negotiator:"Maria Elena Moreno",case_manager:"Maria Elena Moreno",creditor:"CAP ONE",debt:"$5248.92",response_date:"",urgent:"no",status:"Stip sent to client"},{client:"Peyton Lachance",negotiator:"Sean Porter",case_manager:"Sean Porter",creditor:"CAPITAL ONE",debt:"$7370.21",response_date:"4/22/26",urgent:"no",status:"Stip sent to client"},{client:"Peyton Hargrove",negotiator:"Jason Turner",case_manager:"Jason Turner",creditor:"DISCOVERBANK",debt:"$13595.76",response_date:"",urgent:"no",status:"Stip sent to client"},{client:"Logan Yoon",negotiator:"Marcus Alder",case_manager:"Sean Porter",creditor:"CB/VICSCRT",debt:"$1045.70",response_date:"3/30/26",urgent:"no",status:"Stip sent to client"},{client:"Peyton Yoon",negotiator:"Jon Ellison",case_manager:"Jon Ellison",creditor:"CB/EXPRESS",debt:"$2238.58",response_date:"5/01/26",urgent:"no",status:"Stip sent to client"},{client:"Alex Hargrove",negotiator:"Marcus Alder",case_manager:"Jason Turner",creditor:"CAPITAL ONE",debt:"$10182.40",response_date:"",urgent:"no",status:"Stip sent to client"},{client:"Logan Quintero",negotiator:"Maria Elena Moreno",case_manager:"Maria Elena Moreno",creditor:"DISCOVERBANK",debt:"$8404.11",response_date:"1/26/26",urgent:"no",status:"Stip sent to client"},{client:"Jordan Lachance",negotiator:"Sean Porter",case_manager:"Sean Porter",creditor:"CREDITONEBNK",debt:"$2239.88",response_date:"",urgent:"no",status:"Negotiation"},{client:"Shea Strand",negotiator:"Ross Paxton",case_manager:"Ross Paxton",creditor:"SYNCB/CARECR",debt:"$2407.31",response_date:"4/29/26",urgent:"no",status:"Negotiation"},{client:"Tatum Okafor",negotiator:"Sean Porter",case_manager:"Sean Porter",creditor:"DISCOVERBANK",debt:"$4277.44",response_date:"4/23/26",urgent:"no",status:"Negotiation"},{client:"Cameron Castellan",negotiator:"Ross Paxton",case_manager:"Ross Paxton",creditor:"BK OF AMER",debt:"$4117.76",response_date:"6/02/26",urgent:"no",status:"Negotiation"},{client:"Morgan Barrow",negotiator:"Marcus Alder",case_manager:"Jason Turner",creditor:"ONEMAIN",debt:"$13420.96",response_date:"",urgent:"no",status:"Negotiation"},{client:"Skyler Lachance",negotiator:"Maria Elena Moreno",case_manager:"Jason Turner",creditor:"UPGRADE INC",debt:"$19476.45",response_date:"5/04/26",urgent:"no",status:"Negotiation"},{client:"Taylor Rasmussen",negotiator:"Marcus Alder",case_manager:"Maria Elena Moreno",creditor:"WFBNA CARD",debt:"$22057.09",response_date:"",urgent:"no",status:"Negotiation"},{client:"Casey Vaughn",negotiator:"Felipe Garza",case_manager:"Sean Porter",creditor:"CREDITONEBNK",debt:"$957.76",response_date:"7/08/26",urgent:"no",status:"Negotiation"},{client:"Wren Farrow",negotiator:"Jon Ellison",case_manager:"Jon Ellison",creditor:"CBNA",debt:"$3166.66",response_date:"4/01/26",urgent:"no",status:"Negotiation"},{client:"Cameron Ferreira",negotiator:"Jon Ellison",case_manager:"Jon Ellison",creditor:"Discover",debt:"$6017.77",response_date:"4/02/26",urgent:"no",status:"Negotiation"},{client:"Finley Vaughn",negotiator:"Jon Ellison",case_manager:"Jon Ellison",creditor:"AVANT",debt:"$8472.33",response_date:"4/11/26",urgent:"no",status:"Negotiation"},{client:"Marley Hargrove",negotiator:"Marcus Alder",case_manager:"Jason Turner",creditor:"DISCOVERBANK",debt:"$10495.57",response_date:"5/08/26",urgent:"no",status:"Negotiation"},{client:"Quinn Petrakis",negotiator:"Felipe Garza",case_manager:"Jon Ellison",creditor:"CAP ONE",debt:"$8500.82",response_date:"3/21/26",urgent:"no",status:"Negotiation"},{client:"Dana Strand",negotiator:"Ross Paxton",case_manager:"Ross Paxton",creditor:"JPMCB CARD",debt:"$32178.94",response_date:"8/10/26",urgent:"no",status:"Negotiation"},{client:"Logan Abernathy",negotiator:"Marcus Alder",case_manager:"Jon Ellison",creditor:"CAPITAL ONE",debt:"$7889.14",response_date:"4/06/26",urgent:"no",status:"Negotiation"},{client:"Morgan Collier",negotiator:"Jon Ellison",case_manager:"Jon Ellison",creditor:"Citibank",debt:"$29474.98",response_date:"6/22/24",urgent:"no",status:"Negotiation"},{client:"Kendall Farrow",negotiator:"Marcus Alder",case_manager:"Sean Porter",creditor:"BK OF AMER",debt:"$34945.51",response_date:"1/07/27",urgent:"no",status:"Negotiation"},{client:"Wren Barrow",negotiator:"Sean Porter",case_manager:"Sean Porter",creditor:"WFBNA CARD",debt:"$9103.90",response_date:"3/31/26",urgent:"no",status:"Negotiation"},{client:"Tatum Underhill",negotiator:"Sean Porter",case_manager:"Sean Porter",creditor:"CREDITONEBNK",debt:"$1052.35",response_date:"3/28/26",urgent:"no",status:"Negotiation"}];
 
 // ── TIME FILTER ───────────────────────────────────────────────────────────────
 let currentPeriod='week';
@@ -752,7 +753,7 @@ function buildRiskTable(){
 // Source: xlsx tracking log (same as open cases table)
 const OPEN_TOTALS={
   stipSent:47, awaitStip:68, negotiation:45,
-  noResponseAwait:31, // Marlon's await stip with no response date from CRM
+  noResponseAwait:31, // Marcus's await stip with no response date from CRM
   fernandoActive:17
 };
 
@@ -763,7 +764,7 @@ function buildDirectives(period){
   const directives=[
     {icon:'▶',text:`<strong>Close ${OPEN_TOTALS.stipSent} stips</strong> — <span>${OPEN_TOTALS.stipSent} cases have stip sent to client awaiting signature. Call each client today.</span>`},
     {icon:'▶',text:`<strong>Address ${OPEN_TOTALS.awaitStip} awaiting stipulation</strong> — <span>${OPEN_TOTALS.awaitStip} cases are staged and ready — push for signature or response date.</span>`},
-    {icon:'▶',text:`<strong>Fernando Gallego: ${OPEN_TOTALS.fernandoActive} active cases, 21% close rate</strong> — <span>Lowest close rate on the team. Review pipeline before noon.</span>`},
+    {icon:'▶',text:`<strong>Felipe Garza: ${OPEN_TOTALS.fernandoActive} active cases, 21% close rate</strong> — <span>Lowest close rate on the team. Review pipeline before noon.</span>`},
     {icon:'▶',text:`<strong>${highRisk} high-risk cases flagged</strong> — <span>See At-Risk Engine tab for full list with actions.</span>`},
   ];
   const el=document.getElementById('cmd-directives');
@@ -879,34 +880,34 @@ function buildMomCharts(){
 // ── WINS/LOSSES BY REP DATA ───────────────────────────────────────────────────
 const WL_REP={
   yesterday:{
-    'Marlon Altamirano':{won:1,lost:0},'Joe Esquivel':{won:1,lost:0},
-    'Maria Paula Marin':{won:2,lost:0},'Roscoe Perkett':{won:4,lost:0},
-    'Shawn Prioleau':{won:0,lost:0},'Fernando Gallego':{won:0,lost:0},'Jacob Trowbridge':{won:0,lost:0}
+    'Marcus Alder':{won:1,lost:0},'Jon Ellison':{won:1,lost:0},
+    'Maria Elena Moreno':{won:2,lost:0},'Ross Paxton':{won:4,lost:0},
+    'Sean Porter':{won:0,lost:0},'Felipe Garza':{won:0,lost:0},'Jason Turner':{won:0,lost:0}
   },
   week:{
-    'Marlon Altamirano':{won:4,lost:0},'Joe Esquivel':{won:3,lost:0},
-    'Maria Paula Marin':{won:4,lost:0},'Roscoe Perkett':{won:7,lost:0},
-    'Shawn Prioleau':{won:7,lost:0},'Fernando Gallego':{won:2,lost:0},'Jacob Trowbridge':{won:1,lost:0}
+    'Marcus Alder':{won:4,lost:0},'Jon Ellison':{won:3,lost:0},
+    'Maria Elena Moreno':{won:4,lost:0},'Ross Paxton':{won:7,lost:0},
+    'Sean Porter':{won:7,lost:0},'Felipe Garza':{won:2,lost:0},'Jason Turner':{won:1,lost:0}
   },
   lastweek:{
-    'Marlon Altamirano':{won:19,lost:0},'Joe Esquivel':{won:9,lost:1},
-    'Maria Paula Marin':{won:6,lost:0},'Roscoe Perkett':{won:6,lost:0},
-    'Shawn Prioleau':{won:13,lost:0},'Fernando Gallego':{won:1,lost:0},'Jacob Trowbridge':{won:2,lost:0}
+    'Marcus Alder':{won:19,lost:0},'Jon Ellison':{won:9,lost:1},
+    'Maria Elena Moreno':{won:6,lost:0},'Ross Paxton':{won:6,lost:0},
+    'Sean Porter':{won:13,lost:0},'Felipe Garza':{won:1,lost:0},'Jason Turner':{won:2,lost:0}
   },
   month:{
-    'Marlon Altamirano':{won:70,lost:2},'Joe Esquivel':{won:26,lost:1},
-    'Maria Paula Marin':{won:28,lost:0},'Roscoe Perkett':{won:40,lost:0},
-    'Shawn Prioleau':{won:47,lost:0},'Fernando Gallego':{won:14,lost:2},'Jacob Trowbridge':{won:12,lost:1}
+    'Marcus Alder':{won:70,lost:2},'Jon Ellison':{won:26,lost:1},
+    'Maria Elena Moreno':{won:28,lost:0},'Ross Paxton':{won:40,lost:0},
+    'Sean Porter':{won:47,lost:0},'Felipe Garza':{won:14,lost:2},'Jason Turner':{won:12,lost:1}
   },
   quarter:{
-    'Marlon Altamirano':{won:188,lost:3},'Joe Esquivel':{won:127,lost:8},
-    'Maria Paula Marin':{won:57,lost:1},'Roscoe Perkett':{won:113,lost:8},
-    'Shawn Prioleau':{won:160,lost:3},'Fernando Gallego':{won:38,lost:2},'Jacob Trowbridge':{won:25,lost:1}
+    'Marcus Alder':{won:188,lost:3},'Jon Ellison':{won:127,lost:8},
+    'Maria Elena Moreno':{won:57,lost:1},'Ross Paxton':{won:113,lost:8},
+    'Sean Porter':{won:160,lost:3},'Felipe Garza':{won:38,lost:2},'Jason Turner':{won:25,lost:1}
   },
   ytd:{
-    'Marlon Altamirano':{won:188,lost:3},'Joe Esquivel':{won:127,lost:8},
-    'Maria Paula Marin':{won:57,lost:1},'Roscoe Perkett':{won:113,lost:8},
-    'Shawn Prioleau':{won:160,lost:3},'Fernando Gallego':{won:38,lost:2},'Jacob Trowbridge':{won:25,lost:1}
+    'Marcus Alder':{won:188,lost:3},'Jon Ellison':{won:127,lost:8},
+    'Maria Elena Moreno':{won:57,lost:1},'Ross Paxton':{won:113,lost:8},
+    'Sean Porter':{won:160,lost:3},'Felipe Garza':{won:38,lost:2},'Jason Turner':{won:25,lost:1}
   }
 };
 
@@ -1112,14 +1113,7 @@ function populateAgentSelect(){
 async function callAI(prompt){
   const out=document.getElementById('ai-out');
   out.className='ai-out';
-  out.innerHTML='<span class="spin">↻</span>  Analyzing...';
-  try{
-    const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:1000,messages:[{role:'user',content:prompt}]})});
-    const data=await r.json();
-    const text=data.content?.map(b=>b.text||'').join('')||'No response.';
-    out.className='ai-out';out.textContent=text;
-  }catch(e){out.className='ai-out';out.textContent='Connection error.';}
+  out.textContent='AI coaching is switched off in this demo. In the working version, this panel returns a short, case-specific action plan for the rep.';
 }
 
 function runCase(){
@@ -1130,7 +1124,7 @@ function runCase(){
 }
 
 function aiCase(client,status,rep){
-  callAI(`You are a coaching AI for Slate Financial, a debt relief negotiation company. Pipeline: 116 active cases, 24.3% close rate. Awaiting Stip: 53 ($210K), Negotiation: 50 ($380K), Stip Sent: 19.
+  callAI(`You are a coaching AI for Demo Financial, a debt relief negotiation company. Pipeline: 116 active cases, 24.3% close rate. Awaiting Stip: 53 ($210K), Negotiation: 50 ($380K), Stip Sent: 19.
 
 Case: ${client} | Status: ${status} | Negotiator: ${rep||'Unassigned'}
 
@@ -1146,14 +1140,14 @@ Direct, tactical, under 160 words.`);
 }
 
 function quick(q){
-  callAI(`Slate Financial ops data:
-- Marlon: 606 cases, 188W/3L (31% CR), 39 active
-- Shawn: 388 cases, 160W/3L (41%), 22 active
-- Joe: 375 cases, 127W/8L (34%), 20 active
-- Roscoe: 311 cases, 113W/8L (36%), 6 active
-- Maria Paula: 218 cases, 57W/1L (26%), 20 active
-- Fernando: 179 cases, 38W/2L (21%), 14 active — LOWEST CR
-- Jacob: 59 cases, 25W/1L (42%), 2 active
+  callAI(`Demo Financial ops data:
+- Marcus: 606 cases, 188W/3L (31% CR), 39 active
+- Sean: 388 cases, 160W/3L (41%), 22 active
+- Jon: 375 cases, 127W/8L (34%), 20 active
+- Ross: 311 cases, 113W/8L (36%), 6 active
+- Maria Elena: 218 cases, 57W/1L (26%), 20 active
+- Felipe: 179 cases, 38W/2L (21%), 14 active — LOWEST CR
+- Jason: 59 cases, 25W/1L (42%), 2 active
 Active CRM: 116 cases. Awaiting Stip: 53 ($210K). Negotiation: 50 ($380K). Stip Sent: 19 ($104K).
 Momentum: Mar wins=271 (▲18% vs Feb). This week=30 (▼52% vs prior week — partial week).
 CRM vs xlsx discrepancy: xlsx overstated by +20 Awaiting Stip, +31 Stip Sent.
